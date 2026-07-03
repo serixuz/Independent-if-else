@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>If Else</title>
+
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <h2>The setInterval() Method</h2>
+    <p id="demo"></p>
+    <script>
+      myTimer();
+      setInterval(myTimer, 1000);
+      function myTimer() {
+        const date = new Date();
+        document.getElementById('demo').innerHTML = date.toLocaleTimeString();
+      }
+    </script>
+  </body>
+</html>
